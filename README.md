@@ -158,4 +158,10 @@ Simulation uses **discrete 1 ms time steps** (not wall-clock time).
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+## License
+
+This project is licensed under the MIT License.
+
+Copyright (c) 2026 Jarpula Nirjala
+
+See the [LICENSE](LICENSE) file for details..
